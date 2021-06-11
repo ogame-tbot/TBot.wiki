@@ -2,4 +2,4 @@ Welcome to the TBot wiki!
 
 ## Configuration guide
 * English (TODO)
-* Italian (TODO)
+* [Italiano](https://github.com/ogame-tbot/TBot/wiki/Guida-configurazione)
