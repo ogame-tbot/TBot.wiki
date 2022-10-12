@@ -1,11 +1,11 @@
 # TBot
-## General Help for the Bot settings.json file
+## Allgemeine Hilfe für die Bot settings.json Datei.
 
-This is a general guide to deal with setting up TBot. In case you need specific help, please drop us a line at the Discord server:
+Dies ist eine allgemeine Anleitung zum Einrichten von TBot. Falls Sie spezielle Hilfe benötigen, schreiben Sie uns bitte eine Nachricht auf dem Discord-Server:
 
 [![Stories in Ready](https://discordapp.com/api/guilds/801453618770214923/widget.png?style=banner2)](https://discord.gg/NZSaY4aQ7J)
 
-### Login
+### Einloggen
 
     "Credentials": {
 		"Universe": "",
@@ -18,6 +18,17 @@ This is a general guide to deal with setting up TBot. In case you need specific 
 			"Password": ""
 		}
     }
+
+
+Im Teil „Credentials“ sind die Informationen wie folgt einzugeben.
+
+"Universe": "",			ist der Name Ihres Universums mit einem großen Anfangsbuchstaben
+"Email": "",			ist die Adresse, mit der Sie sich bei Ogame anmelden
+"Password": "",			ist das Passwort, mit dem Sie sich bei Ogame anmelden
+"Language": "",			ist die Spracheinstellung Ihres Universums, in Nicht-Großbuchstaben	
+"LobbyPioneers": false,		ist nur für die Pioneers Lobby, setzen Sie es auf true
+
+„Universum“ ist der Name Ihres Universums mit einem großen Anfangsbuchstaben (z. B. ___Myuniverse___ ). „E-Mail“ ist die Adresse, mit der Sie sich bei Ogame anmelden, sowie das „Passwort“. Die Einstellung „Sprache“ besteht aus den beiden Buchstaben, die die Spracheinstellung Ihres Universums darstellen, in Nicht-Großbuchstaben (z. B. ***en, es, it, fr, ar*** usw.), was auch das Land der ist Server. `LobbyPioneers` ist nur für die Pioneers Lobby, setzen Sie es auf ***true*** und verwenden Sie Ihre Zugangsdaten in den Feldern `Benutzername` und `Passwort`.
 
 
 In the `Credentials` part, the information in simple to understand. `Universe` is the name of you universe with Initial Capital Letter(ex. ___Myuniverse___ ). `Email` is the address you use to login to Ogame, as well as the `Password`. The `Language` setting is the two letters which are the language setting of you universe in non capital letters (ex. ***en, es, it, fr, ar***, etcetera), which is also the country of the server. The `LobbyPioneers` is for the Pioneers Lobby only, set it to  ***true*** and use your credentials in the `Username` and `Password` fields.
