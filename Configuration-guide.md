@@ -23,9 +23,13 @@ Dies ist eine allgemeine Anleitung zum Einrichten von TBot. Falls Sie spezielle 
 Im Teil „Credentials“ sind die Informationen wie folgt einzugeben.
 
 "Universe": "",			ist der Name Ihres Universums mit einem großen Anfangsbuchstaben
+
 "Email": "",			ist die Adresse, mit der Sie sich bei Ogame anmelden
+
 "Password": "",			ist das Passwort, mit dem Sie sich bei Ogame anmelden
+
 "Language": "",			ist die Spracheinstellung Ihres Universums, in Nicht-Großbuchstaben	
+
 "LobbyPioneers": false,		ist nur für die Pioneers Lobby, setzen Sie es auf true
 
 „Universum“ ist der Name Ihres Universums mit einem großen Anfangsbuchstaben (z. B. ___Myuniverse___ ). „E-Mail“ ist die Adresse, mit der Sie sich bei Ogame anmelden, sowie das „Passwort“. Die Einstellung „Sprache“ besteht aus den beiden Buchstaben, die die Spracheinstellung Ihres Universums darstellen, in Nicht-Großbuchstaben (z. B. ***en, es, it, fr, ar*** usw.), was auch das Land der ist Server. `LobbyPioneers` ist nur für die Pioneers Lobby, setzen Sie es auf ***true*** und verwenden Sie Ihre Zugangsdaten in den Feldern `Benutzername` und `Passwort`.
