@@ -1,51 +1,50 @@
 # TBot
-## Allgemeine Hilfe für die Bot settings.json Datei.
+## General help for the bot instance_settings.json file.
 
-Dies ist eine allgemeine Anleitung zum Einrichten von TBot. Falls Sie spezielle Hilfe benötigen, schreiben Sie uns bitte eine Nachricht auf dem Discord-Server:
+This is a general guide to setting up TBot. If you need specific help, please write us a message on the Discord server:
 
 [![Stories in Ready](https://discordapp.com/api/guilds/801453618770214923/widget.png?style=banner2)](https://discord.gg/NZSaY4aQ7J)
 
-### Einloggen
+### Log in
+```
+  "Credentials": {
+    "Universe": "",
+    "Email": "",
+    "Password": "",
+    "Language": "",
+    "LobbyPioneers": false,
+    "BasicAuth": {
+      "Username": "",
+      "Password": ""
+    },
+```    
 
-    "Credentials": {
-		"Universe": "",
-		"Email": "",
-		"Password": "",
-		"Language": "",
-		"LobbyPioneers": false,
-		"BasicAuth": {
-			"Username": "",
-			"Password": ""
-		}
-    }
+In the "Credentials" section, enter the information as follows.
 
+"Universe": "",			is the name of your universe with a capital initial letter
 
-Im Teil „Credentials“ sind die Informationen wie folgt einzugeben.
+"Email": "",			is the address you use to log in to Ogame
 
-"Universe": "",			ist der Name Ihres Universums mit einem großen Anfangsbuchstaben
+"Password": "",			is the password you use to log in to Ogame
 
-"Email": "",			ist die Adresse, mit der Sie sich bei Ogame anmelden
+"Language": "",			is the language setting of your universe, in non-capital letters	
 
-"Password": "",			ist das Passwort, mit dem Sie sich bei Ogame anmelden
+"LobbyPioneers": false,		is only for the Pioneers Lobby, if you are not sure, leave it out, otherwise set it to true
 
-"Language": "",			ist die Spracheinstellung Ihres Universums, in Nicht-Großbuchstaben	
+"Universe" is the name of your universe with a capital initial letter (e.g. ___Myuniverse___ ). "Email" is the address you use to log in to Ogame and the "Password". The "Language" setting consists of the two letters that represent the language setting of your universe, in non-capital letters(e.g. **en, es, it, fr, ar** etc.), which is also the country of the server. `LobbyPioneers` is only for the Pioneers Lobby, set it to **true** and use your credentials in the `username` and `password` fields.
 
-"LobbyPioneers": false,		ist nur für die Pioneers Lobby, setzen Sie es auf true
-
-„Universum“ ist der Name Ihres Universums mit einem großen Anfangsbuchstaben (z. B. ___Myuniverse___ ). „E-Mail“ ist die Adresse, mit der Sie sich bei Ogame anmelden, sowie das „Passwort“. Die Einstellung „Sprache“ besteht aus den beiden Buchstaben, die die Spracheinstellung Ihres Universums darstellen, in Nicht-Großbuchstaben (z. B. ***en, es, it, fr, ar*** usw.), was auch das Land der ist Server. `LobbyPioneers` ist nur für die Pioneers Lobby, setzen Sie es auf ***true*** und verwenden Sie Ihre Zugangsdaten in den Feldern `Benutzername` und `Passwort`.
-
-
-In the `Credentials` part, the information in simple to understand. `Universe` is the name of you universe with Initial Capital Letter(ex. ___Myuniverse___ ). `Email` is the address you use to login to Ogame, as well as the `Password`. The `Language` setting is the two letters which are the language setting of you universe in non capital letters (ex. ***en, es, it, fr, ar***, etcetera), which is also the country of the server. The `LobbyPioneers` is for the Pioneers Lobby only, set it to  ***true*** and use your credentials in the `Username` and `Password` fields.
 
 ### Connection
+```
+  "General":
+    "Host": "localhost",
+    "Port": "8080",
 
-    "General": {
-        "UserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.110 Safari/537.36",
-        "Host": "localhost",
-        "Port": "8080",
-    }
+```
+In this section, the `Host` setting is used so you can access the game in the browser and play. For example, if you leave localhost, you'll access the game in the address ***http://localhost:8080/game/index.php*** , but it'll only be accessible from your computer. If you set it to your computer's local network IP address, (ex. 192.168.1.10), you can access it at  ***http://192.168.1.10:8080/game/index.php*** and so on. As for the `Port`, you can use any port you want, just try not to set it to anything another program is using.
 
-In this section,  the `Host` setting is used so you can access the game in the broswer and play. for example, if you leave localhost, you'll access the game in the address ***http://localhost:8080/game/index.php*** , but it'll only be accessible from your computer. if you set it to your computer's local network IP address, (ex. 192.168.1.10), you can access it at  ***http://192.168.1.10:8080/game/index.php*** and so on. As for the `Port`, you can use any port you want, just try not to set it to anything another program is using.
+This is not the bot's WebUI, the port for the WebUI is defined in the setting.json file and is **http://localhost:9090** by default.
+From the WebUI you can access and edit the instance_setting.json file, access the log with sorting functions, and access the game.
 
 #### Proxy Settings and else for connection:
 
@@ -61,33 +60,35 @@ In this section,  the `Host` setting is used so you can access the game in the b
     "CustomTitle": "",
     "SlotsToLeaveFree": 1
 
-`Enabled` refers to as where you want to use a proxy or not. If you want it set to ***true***. `Address` is the Proxy's IP address, and type can be for example ***socks4, socks5***, etc, depending on your proxy. Also you can write here the `Username` and `Password` to login to your proxy service. If `LoginOnly` is set to true, TBot only uses it to login to the game.
+`Enabled` refers to as where you want to use a proxy or not. If you want it set to ***true***. `Address` is the Proxy's IP address, and type can be for example ***socks4, socks5***, etc, depending on your proxy. Also, you can write here the `Username` and `Password` to login to your proxy service. If `LoginOnly` is set to true, TBot only uses it to login to the game.
 
 `CustomTitle` will modify the titlebar of the command prompt or shell window where TBot is running, which helps ID the account it is working on.
 `SlotsToLeaveFree` refers to how many slots will missions sent by TBot leave free for playing or contingency, so as to not take all spaces up. This setting is overridden when being attacked, so be careful to procure many free slots in the game via the Store or increasing computing research.
 
 #### SleepMode
-
-    "SleepMode": {
-      "Active": false,
-      "GoToSleep": "23:15",
-      "WakeUp": "07:05",
-      "PreventIfThereAreFleets": true,
-      "TelegramMessenger": {
-      "Active": false
-      },
-      "AutoFleetSave": {
-        "Active": true,
-        "OnlyMoons": true,
-        "ForceUnsafe": true,
-        "DeutToLeave": 200000,
-        "Recall": true
-      }
-
+```
+"SleepMode": {
+	"Active": false,
+	"GoToSleep": "23:15",
+	"WakeUp": "07:05",
+	"PreventIfThereAreFleets": true,
+	"TelegramMessenger": {
+		"Active": false
+	},
+	"AutoFleetSave": {
+		"Active": true,
+		"OnlyMoons": true,
+		"DeutToLeave": 200000,
+		"Recall": true,
+		"DefaultMission": "Deploy"
+	}
+},
+```
 Sleep Mode settings go as follows:
-`Active` must be set to true or false. If true, TBot will Turn itself off completely at the set time, and it takes into account SERVER TIME (your computer or server), TBot will then  wake up at the  time set in the `WakeUp` line (notice 24 hr format). If `PreventIfThereAreFleets` is set to true, TBot will wait for fleets to return before going into sleep mode, else it will not wait. The `TelegramMessenger` setting here lets you know via message that TBot is about to go to sleep. Sleep mode means the program does not interact with Ogame servers, so take into account that all other missions and even the defender setting will be overlooked during sleep.
+`Active` must be set to true or false. If true, TBot will turn itself off completely at the `GoToSleep`set time, and it takes into account SERVER TIME (your computer or server), TBot will then wake up at the time set in the `WakeUp` line (notice 24 hr format). If `PreventIfThereAreFleets` is set to true, TBot will wait for fleets to return before going into sleep mode, else it will not wait. The `TelegramMessenger` setting here lets you know via message that TBot is about to go to sleep. Sleep mode means the program does not interact with Ogame servers, so take into account that all other missions and even the defender setting will be overlooked during sleep.
 
-As for the `AutoFleetSave` function, if set to true, TBot will make your fleet fly before entering SleepMode, if  `OnlyMoons` set to true, it will only make fleets in moons fly, and `ForceUnsafe` means when set to true that it will use missions that are not DEPLOY in order to do that fleetsave mission. `DeutToLeave` is in every place that fleets are taking off from, and if `Recall` is set to true, TBot will make sure the fleet is recalled in time for it to be home at the `WakeUp` time.
+The `AutoFleetSave` function can be enabled to make your fleet fly before entering SleepMode. If `OnlyMoons` is set to true, it will only make fleets on moons fly. `DeutToLeave` is set for all fleet takeoff locations. If `Recall` is enabled, TBot will recall the fleet in time for it to return home by the `WakeUp` time. `DefaultMission` can be set to 'Deploy', 'Colonize', 'Harvest', or 'Spy' to define the mission used to send the fleet.
+
 
 #### Defender Settings
 
