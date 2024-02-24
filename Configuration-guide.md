@@ -175,3 +175,21 @@ In the early game, the settings:
 ## AutoHarvest
 ## AutoColonize
 ## AutoDiscovery
+## list ship 
+* SmallCargo
+* LargeCargo
+* LightFighter
+* HeavyFighter
+* Cruiser
+* Battleship
+* ColonyShip
+* Recycler
+* EspionageProbe
+* Bomber
+* SolarSatellite
+* Destroyer
+* Deathstar
+* Battlecruiser
+* Crawler
+* Reaper
+* Pathfinder
