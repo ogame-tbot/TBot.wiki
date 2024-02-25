@@ -242,7 +242,9 @@ In the early game, the settings:
 * Pathfinder
 
 ## pause the bot
-
+### windows
 * Left click -> pause 
 * Right click or any letter -> unpause 
-* If Selection is written in the console title, you are in "pause". 
+* If Selection is written in the console title, you are in "pause".
+### Telegram
+check the [README.md](https://github.com/ogame-tbot/TBot/blob/master/README.md) for the sleep command
