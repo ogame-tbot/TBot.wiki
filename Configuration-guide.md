@@ -171,6 +171,53 @@ In the early game, the settings:
 ### AutoRepatriate
 ### BuyOfferOfTheDay
 ## Expeditions
+```
+"Expeditions": {
+        "Active": true,                            /Expeditions On(true) - Off (false)
+        "MinWaitNextFleet": 5,                    /minimum time between expeditions sent in same wave (in seconds)
+        "MaxWaitNextFleet": 15,                    /maximum time between expeditions sent in same wave (in seconds)
+        "PrimaryShip": "LargeCargo",                /primary ship you want to use (SmallCargo, LargeCargo, Pathfinder)
+        "MinPrimaryToSend": 1000,                /at least how many primary ships you want tbot to sent to expedition
+        "PrimaryToKeep": 10000,                /at least how many primary ships you want tbot to keep on planet/moon that expeditions will be sent from
+        "SecondaryShip": "Null",                    /secondary ship you want to use (SmallCargo, LargeCargo, Pathfinder)
+        "MinSecondaryToSend": 0,                /at least how many secondary ships you want tbot to sent to expedition
+        "SecondaryToPrimaryRatio": 2,            /maximum how many of secondary ships in accordance to primary ones should be sent (can still sent less but more than minimum)
+        "ManualShips": {
+            "Active": false,                        /Manual Expeditions On(true) - Off (false)
+            "Ships": {
+                "LargeCargo": 1300,
+                "LightFighter": 26000,
+                "Reaper": 1,
+                "Pathfinder": 1,
+                "EspionageProbe": 1
+            }
+        },
+"WaitForAllExpeditions": false            /if true tbot will wait for all expeditions to come back before sending next round of expeditions
+        "WaitForMajorityOfExpeditions": false,    /if true tbot will wait for at least half expeditions to come back before sending next round of expeditions
+        "MinWaitNextRound": 30,                /minimum time between expeditions rounds sent (in minutes)
+        "MaxWaitNextRound": 300,                /maximum time between expeditions rounds sent (in minutes)
+        "SplitExpeditionsBetweenSystems": {
+            "Active": false,                        /if false tbot will sent expeditions to only same sistem as origin 
+            "Range": 1                            /if true it will split them between different sistems (1 expedition per sistem), range does nothing
+        },
+        "RandomizeOrder": true,                    /if false tbot will send expeditions in origin order specified below, it true it will randomise order
+        "FuelToCarry": 20000,                    /how much fuel to sent on expedition (in case of attack tbot will fleetsave the fleet on the origin with all resources leaving 0 deuterium and when expedition comes back if no deuterium was sent on expedition                                                     (and none found this time), tbot cannot fleetsave that fleet)
+        "Origin": [                                /from where expeditions should be sent, at least 1 origin needs to be specified
+            {
+                "Galaxy": 5,
+                "System": 63,
+                "Position": 8,
+                "Type": "Moon"
+            },
+            {
+                "Galaxy": 5,
+                "System": 64,
+                "Position": 8,
+                "Type": "Moon"
+            }
+        ]
+    },
+```
 ## AutoFarm
 ## AutoHarvest
 ## AutoColonize
@@ -193,3 +240,9 @@ In the early game, the settings:
 * Crawler
 * Reaper
 * Pathfinder
+
+## pause the bot
+
+Left click -> pause
+Right click or any letter -> unpause
+If Selection is written in the console title, you are in "pause".
