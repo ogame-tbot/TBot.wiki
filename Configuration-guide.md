@@ -243,6 +243,6 @@ In the early game, the settings:
 
 ## pause the bot
 
-Left click -> pause
-Right click or any letter -> unpause
-If Selection is written in the console title, you are in "pause".
+* Left click -> pause 
+* Right click or any letter -> unpause 
+* If Selection is written in the console title, you are in "pause". 
