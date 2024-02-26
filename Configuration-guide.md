@@ -168,6 +168,27 @@ In the early game, the settings:
 
   will help you get the Astrophysics going, and in the late game, you can set it to research the only profitable techs, Plasma, Energy ,Intergalactic Research Network, and Astrophysics.
 ### AutoCargo
+```
+"AutoCargo": {
+            "Active": true, //-- True - On //-- False - Off
+            "ExcludeMoons": true, //-- True doesn't try to build ships on moons, //-- False tries to build ships on moons
+            "CargoType": "LargeCargo", //-- Cargo/Ship Type to build: LargeCargo/SmallCargo/Recycler/Pathfinder/ etc. 
+            "RandomOrder": true, //-- True build in random order on planets/moons //-- False build in order on planets/moons
+            "MaxCargosToBuild": 50, //-- Maximum amount to build on check
+            "MaxCargosToKeep": 50, //-- Maximum amount to keep on planet (won't build if it's above this number)
+            "LimitToCapacity": true, //-- True - Limits building cargo ships to amount planet/moon can hold in storage //-- False - ignores limit of storages on planet/moon
+            "SkipIfIncomingTransport": true, //-- True - skips building ships if transport is coming to planet/moon //-- False - Ignores incoming transport
+            "Exclude": [
+                {
+                    "Galaxy": 3,
+                    "System": 333,
+                    "Position": 15,
+                    "Type": "Moon" //-- Doesn't build ships on these planets/moons 
+                }
+            ],
+            "CheckIntervalMin": 60, //-- Minimum wait time in minutes to check if build ships again "maybe not implemented" 
+            "CheckIntervalMax": 240 //-- Maximum wait time in minutes to check if build ships again "maybe not implemented"
+```
 ### AutoRepatriate
 ### BuyOfferOfTheDay
 ## Expeditions
