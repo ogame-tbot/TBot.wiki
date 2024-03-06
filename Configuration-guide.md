@@ -239,6 +239,11 @@ In the early game, the settings:
         ]
     },
 ```
+Automatic mode seems to send 1 of the best combat ships you have, 1 EspionageProb eand 1 Pathfinder with the requested ship. The number of PrimaryShip send is the number you have minus the number you want to keep divided by the number of Expedition you can make.
+
+For example : 
+> Mission: Expedition. Speed: 100% Ships: Destroyer: 1; LargeCargo: 436; EspionageProbe: 1; Pathfinder: 1;
+
 ## AutoFarm
 ## AutoHarvest
 ## AutoColonize
