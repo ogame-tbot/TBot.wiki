@@ -81,6 +81,7 @@ Sleep Mode settings go as follows:
 `Active` must be set to true or false. If true, TBot will turn itself off completely at the `GoToSleep`set time, and it takes into account SERVER TIME (your computer or server), TBot will then wake up at the time set in the `WakeUp` line (notice 24 hr format). If `PreventIfThereAreFleets` is set to true, TBot will wait for fleets to return before going into sleep mode, else it will not wait. The `TelegramMessenger` setting here lets you know via message that TBot is about to go to sleep. Sleep mode means the program does not interact with Ogame servers, so take into account that all other missions and even the defender setting will be overlooked during sleep.
 
 ### AutoFleetSave 
+
 ```
 		"AutoFleetSave": {
 			"Active": true,
@@ -116,12 +117,20 @@ The actions TBot does once an attack is being received and is **not** ignored be
 Other actions by the Defender settings are `SpyAttacker`, `MessageAttacker` and `TelegramMessenger`  which are self explanatory,  and `Alarm`, which if set to true, will play a loud sound in your computer (useless if TBot is in a remote server) .
 
 ###Autofleet
+
 ###WhiteList
-The `WhiteList` setting, tells TBot which players (by their Ogame ID) are allowed to attack your account even when Defender is active.
+
+The `WhiteList` setting tells TBot which players (by their Ogame ID) are allowed to attack your account, even if Defender is enabled.
+To find a player's ID, you can go to ***http://localhost:8080/api/players.xml*** (adjust if you have changed the default setting).
+
 ###SpyAttacker
+
 ###MessageAttacker
+
 ###TelegramMessenger
+
 ###Alarm
+
 ## Brain
 This section controls most of the actions in TBot, specially when it comes to building things and researching.
 
@@ -141,6 +150,7 @@ This section turn on or off the AutoMine actions, which include settings for the
 means the max metal mine to be built by the brain is a level 40 mine, etceteras.
 The following lines:
 
+```
       "OptimizeForStart": true,
       "PrioritizeRobotsAndNanites": false,
       "BuildDepositIfFull": false,
@@ -149,14 +159,18 @@ The following lines:
       "DeutToLeaveOnMoons": 1000000,
       "CheckIntervalMin": 10,
       "CheckIntervalMax": 20
+```
 are especially useful in the beginning, when your priorities in terms of buildings have to do with getting Nanites built and your deposits with some space. Also in the initial part of the game, it is important for the Brain to check often what needs to be built.
 ### LifeformAutoMine
+
 ### LifeformAutoResearch
+
 ### AutoResearch
+
 When this setting is set to true, TBot will do the research in the planet set, much like the brain builds things. So you set the levels of technologies you want, a Target planet to do the research, an origin and type of ship to sent the resources to complete the research. It can be the same or a different planet from the `AutoMine` settings.
 
 In the early game, the settings:
-
+```
       "OptimizeForStart": true,
       "EnsureExpoSlots": true,
       "PrioritizeAstrophysics": true,
@@ -165,9 +179,10 @@ In the early game, the settings:
       "PrioritizeIntergalacticResearchNetwork": true,
       "CheckIntervalMin": 10,
       "CheckIntervalMax": 20
-
-  will help you get the Astrophysics going, and in the late game, you can set it to research the only profitable techs, Plasma, Energy ,Intergalactic Research Network, and Astrophysics.
+```
+will help you get the Astrophysics going, and in the late game, you can set it to research the only profitable techs, Plasma, Energy ,Intergalactic Research Network, and Astrophysics.
 ### AutoCargo
+
 ```
 "AutoCargo": {
             "Active": true, //-- True - On //-- False - Off
@@ -190,8 +205,11 @@ In the early game, the settings:
             "CheckIntervalMax": 240 //-- Maximum wait time in minutes to check if build ships again "maybe not implemented"
 ```
 ### AutoRepatriate
+
 ### BuyOfferOfTheDay
+
 ## Expeditions
+
 ```
 "Expeditions": {
         "Active": true,                            /Expeditions On(true) - Off (false)
