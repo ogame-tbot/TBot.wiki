@@ -153,9 +153,9 @@ The following lines:
 ```
       "OptimizeForStart": true,
       "PrioritizeRobotsAndNanites": false,
-      "BuildDepositIfFull": false,
-      "DepositHours": 6,
-      "MaxDaysOfInvestmentReturn": 365,
+      "BuildDepositIfFull": false,       //build deposit regardless of `DepositHours`if it's full
+      "DepositHours": 6,                 //calculates and builds storage for x hours (here it's 6)
+      "MaxDaysOfInvestmentReturn": 365,  //Will not build if the ROI Exede 365, can help egualise planets, but will need to be adapted. 
       "DeutToLeaveOnMoons": 1000000,
       "CheckIntervalMin": 10,
       "CheckIntervalMax": 20
@@ -265,7 +265,66 @@ For example :
 ## AutoFarm
 ## AutoHarvest
 ## AutoColonize
+```
+"AutoColonize": {
+		"Active": true, //build ship and colonize or not 
+		"Origin": {  //from where to send ship
+			"Galaxy": 5,
+			"System": 64,
+			"Position": 8,
+			"Type": "Planet"
+		},
+		"SlotsToLeaveFree": 0,
+		"Abandon": {
+			"Active": true,  //Abandon *new* planets based on condition, don't abandon a planet after you have a few buildings on it. 
+			"MinTemperatureAcceptable": -130, //under this value, the planet goes bye-bye
+			"MaxTemperatureAcceptable": 260  //above this value, the planet goes bye-bye
+		},
+		"IntensiveResearch" : {  //Send more than one ship, even if you only have one planet left to find, you may need to build ships manually. 
+			"Active": false,
+			"MaxSlots": 10,
+			"MinWaitNextFleet": 25,
+			"MaxWaitNextFleet": 55
+		},
+		"Targets": [ // wher eyou want you next planet 
+			{
+				"Galaxy": 1,
+				"StartSystem": 123,
+				"EndSystem": 123,
+				"StartPosition": 7,
+				"EndPosition": 9,
+				"MaxPlanets": 1  //maximum number of planets with these parameters, here it would be 1 planet between 7 and 9 in system 123
+			},
+			{
+				"Galaxy": 3,
+				"StartSystem": 150,
+				"EndSystem": 350,
+				"StartPosition": 15,
+				"EndPosition": 15,
+				"MaxPlanets": 2 //maximum number of planets with these parameters, here it would be 2 planets at pos 15 betwen system 150 and 350
+			}
+		],
+		"RandomPosition": true,
+		"CheckIntervalMin": 30,
+		"CheckIntervalMax": 60
+	},
+```
 ## AutoDiscovery
+```
+"AutoDiscovery": {
+		"Active": true,         //Send Discovery Fleet or not
+		"Origin": {
+			"Galaxy": 5,
+			"System": 64,
+			"Position": 8,
+			"Type": "Planet"
+		},
+		"MaxSlots": 5,           //max number of slots used by discovery, can't be more than the number of fleets you have minus `SlotsToLeaveFree` (see `General`)
+		"MaxFailures": 5,        //Once reached, it waits an interval before retrying. 
+		"CheckIntervalMin": 30,
+		"CheckIntervalMax": 60
+	}
+```
 ## list ship 
 * SmallCargo
 * LargeCargo
