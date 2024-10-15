@@ -237,7 +237,7 @@ will help you get the Astrophysics going, and in the late game, you can set it t
         "MaxWaitNextRound": 300,                /maximum time between expeditions rounds sent (in minutes)
         "SplitExpeditionsBetweenSystems": {
             "Active": false,                        /if false tbot will sent expeditions to only same sistem as origin 
-            "Range": 1                            /if true it will split them between different sistems (1 expedition per sistem), range does nothing
+            "Range": 1                            /If true, it will split them between different systems (1 expedition per system), range 0 is +-0-1 from origin, range 1 is +-0-2 from origin, etc...
         },
         "RandomizeOrder": true,                    /if false tbot will send expeditions in origin order specified below, it true it will randomise order
         "FuelToCarry": 20000,                    /how much fuel to sent on expedition (in case of attack tbot will fleetsave the fleet on the origin with all resources leaving 0 deuterium and when expedition comes back if no deuterium was sent on expedition                                                     (and none found this time), tbot cannot fleetsave that fleet)
