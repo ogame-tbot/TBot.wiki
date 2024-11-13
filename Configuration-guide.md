@@ -72,7 +72,7 @@ From the WebUI you can access and edit the instance_setting.json file, access th
 		"Active": false,
 		"GoToSleep": "23:15",
 		"WakeUp": "07:05",
-		"PreventIfThereAreFleets": true,
+		"PreventIfThereAreFleets": true, // wait for all fleet before sleep time if set to true, if set to false don't wait until all fleet are back ,fleet back after sleep time stay on planet during sleep, tbot will not send fleet that return after sleep time regardless of this parameter
 		"TelegramMessenger": {
 			"Active": false
 		},
@@ -220,9 +220,9 @@ will help you get the Astrophysics going, and in the late game, you can set it t
         "PrimaryToKeep": 10000,                /at least how many primary ships you want tbot to keep on planet/moon that expeditions will be sent from
         "SecondaryShip": "Null",                    /secondary ship you want to use (SmallCargo, LargeCargo, Pathfinder)
         "MinSecondaryToSend": 0,                /at least how many secondary ships you want tbot to sent to expedition
-        "SecondaryToPrimaryRatio": 2,            /maximum how many of secondary ships in accordance to primary ones should be sent (can still sent less but more than minimum)
+        "SecondaryToPrimaryRatio": 2,            /maximum how many of secondary ships in accordance to primary ones should be sent 
         "ManualShips": {
-            "Active": false,                        /Manual Expeditions On(true) - Off (false)
+            "Active": false,                        /Manual Expeditions On(true) - Off (false) - 
             "Ships": {
                 "LargeCargo": 1300,
                 "LightFighter": 26000,
@@ -257,12 +257,15 @@ will help you get the Astrophysics going, and in the late game, you can set it t
         ]
     },
 ```
-Automatic mode seems to send 1 of the best combat ships you have, 1 EspionageProbe and 1 Pathfinder with the requested ship (if you have them). The number of PrimaryShip send is the number you have minus the number you want to keep divided by the number of Expedition you can make.
+Automatic mode is recommended and will send 1 of the best fighter ships you have (probably Reaper), 1 EspionageProbe and 1 Pathfinder with the requested ship (if available). 
+The number of PrimaryShip send is calculated by Tbot and take into acount lifeform bonus to reach the maximum return possible, if the number of selected ship is not enough it will send the maximum ship available minus those to keep and will divide those ship between all free slot, if a slot is not free when sending it will not be taken into account when dividing the number of avaible ship.
 
 For example : 
 > Mission: Expedition. Speed: 100% Ships: Destroyer: 1; LargeCargo: 436; EspionageProbe: 1; Pathfinder: 1;
 
 ## AutoFarm
+Don't distinguish between the Spy Probe sent for the Auto Farm and the Spy Fleet for Fleet Save. 
+
 ## AutoHarvest
 ## AutoColonize
 ```
@@ -283,10 +286,10 @@ For example :
 		"IntensiveResearch" : {  //Send more than one ship, even if you only have one planet left to find, you may need to build ships manually. 
 			"Active": false,
 			"MaxSlots": 10,
-			"MinWaitNextFleet": 25,
+			"MinWaitNextFleet": 25, // Time between two ships, if you have a lot of returning ships increase both. 
 			"MaxWaitNextFleet": 55
 		},
-		"Targets": [ // wher eyou want you next planet 
+		"Targets": [ // where you want you next planet 
 			{
 				"Galaxy": 1,
 				"StartSystem": 123,
