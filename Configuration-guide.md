@@ -328,6 +328,8 @@ Don't distinguish between the Spy Probe sent for the Auto Farm and the Spy Fleet
 		"CheckIntervalMax": 60
 	}
 ```
+### List of usable names in setting or /build
+Defence can only be used with /build
 ## list ship 
 * SmallCargo
 * LargeCargo
@@ -347,10 +349,20 @@ Don't distinguish between the Spy Probe sent for the Auto Farm and the Spy Fleet
 * Reaper
 * Pathfinder
 
+## list defence
+
+- PlasmaTurret
+- IonCannon
+- GaussCannon
+- HeavyLaser
+- LightLaser
+- RocketLauncher
+- AntiBallisticMissiles
+
 ## pause the bot
 ### windows
 * Left click -> pause 
 * Right click or any letter -> unpause 
 * If Selection is written in the console title, you are in "pause".
 ### Telegram
-check the [README.md](https://github.com/ogame-tbot/TBot/blob/master/README.md) for the sleep command
+check the [README.md](https://github.com/ogame-tbot/TBot/blob/master/README.md) for the setup and a command list like /help to get the list of commands available in telegram when using telegram (also don't forget to set the time unit with /ghost, it will not count 1h59 as wrong but as 1h).
