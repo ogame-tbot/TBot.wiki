@@ -328,6 +328,8 @@ Don't distinguish between the Spy Probe sent for the Auto Farm and the Spy Fleet
 		"CheckIntervalMax": 60
 	}
 ```
+WARNING: You must have unlocked the lifeform to send discovery for AutoDiscovery to work (Human, First Tech)
+
 ### List of usable names in setting or /build
 Defence can only be used with /build
 ## list ship 
