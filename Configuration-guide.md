@@ -162,9 +162,75 @@ The following lines:
 ```
 are especially useful in the beginning, when your priorities in terms of buildings have to do with getting Nanites built and your deposits with some space. Also in the initial part of the game, it is important for the Brain to check often what needs to be built.
 ### LifeformAutoMine
-
+``` 
+"LifeformAutoMine": {
+			"Active": true,
+			"Transports": {
+				"Active": true //if not set to true, bot will construct (if "Active": true,) if the resource is on the planet, but will not send the resource.
+			},
+			"StartFromCrystalMineLvl": 20, //Until this level is reached in the Crystal Mine, the bot will not build a lifeform. 
+			"MaxBasePopulationBuilding": 60, 
+			"MaxBaseFoodBuilding": 62,
+			"MaxBaseTechBuilding": 6,
+			"MaxT2Building": 10, //Set the level for the building to create a T2 lifeform. 
+			"MaxT3Building": 8, //Set the level for the building to create a T3 lifeform. 
+			"MaxBuilding6": 5,
+			"MaxBuilding7": 5,
+			"MaxBuilding8": 5,
+			"MaxBuilding9": 5,
+			"MaxBuilding10": 5,
+			"MaxBuilding11": 5,
+			"MaxBuilding12": 5,
+			"Exclude": [
+				{
+					"Galaxy": 3,
+					"System": 333,
+					"Position": 15,
+					"Type": "Planet"
+				}
+			],
+			"PreventIfMoreExpensiveThanNextMine": true, // if the next best building in lifeform costs more than the next best building from automine it will not be started if this is set to true
+			"CheckIntervalMin": 30,
+			"CheckIntervalMax": 60
+```
 ### LifeformAutoResearch
-
+```
+"LifeformAutoResearch": {
+			"Active": true, 
+			"Transports": {
+				"Active": true //if not set to true, bot will research (if "Active": true,) if the resource is on the planet, but will not send the resource.
+			},
+			"MaxResearchLevel": 6, //don't do anything anymore, but can't be removed
+			"MaxTechs11": 6, // 1x are T1 tech, the first tech is top left in the order where they are unlocked. 
+			"MaxTechs12": 6,
+			"MaxTechs13": 6,
+			"MaxTechs14": 6,
+			"MaxTechs15": 6,
+			"MaxTechs16": 6,
+			"MaxTechs21": 6, // T2 tech
+			"MaxTechs22": 6,
+			"MaxTechs23": 6,
+			"MaxTechs24": 6,
+			"MaxTechs25": 6,
+			"MaxTechs26": 6,
+			"MaxTechs31": 6, //T3 tech 
+			"MaxTechs32": 6,
+			"MaxTechs33": 6,
+			"MaxTechs34": 6,
+			"MaxTechs35": 6,
+			"MaxTechs36": 6,
+			"Exclude": [
+				{
+					"Galaxy": 3,
+					"System": 333,
+					"Position": 15,
+					"Type": "Planet"
+				}
+			],
+			"CheckIntervalMin": 30,
+			"CheckIntervalMax": 60
+		},
+```
 ### AutoResearch
 
 When this setting is set to true, TBot will do the research in the planet set, much like the brain builds things. So you set the levels of technologies you want, a Target planet to do the research, an origin and type of ship to sent the resources to complete the research. It can be the same or a different planet from the `AutoMine` settings.
@@ -205,7 +271,36 @@ will help you get the Astrophysics going, and in the late game, you can set it t
             "CheckIntervalMax": 240 //-- Maximum wait time in minutes to check if build ships again "maybe not implemented"
 ```
 ### AutoRepatriate
-
+```
+"AutoRepatriate": {
+    "Active": true, //-- True - Enabled, false - Disabled
+    "ExcludeMoons": false, //-- True - Exclude moons from being repatriated, false - Include moons
+    "MinimumResources": 1000000, //-- Minimum amount of resources (e.g. metal, crystal) to repatriate.
+    "LeaveDeut": { //-- Settings to leave deuterium on target
+        "OnlyOnMoons": true, //-- True - leave deuterium on moons only, false - leave deuterium on both planets and moons
+        "DeutToLeave": 1000000 //-- Amount of deuterium to leave behind.
+    },
+    "Target": { //-- Target planet/moon to send resources to
+        "Galaxy": 5,
+        "System": 63,
+        "Position": 8,
+        "Type": "Moon" //-- Target type: "Planet" or "Moon
+    },
+    "CargoType": "LargeCargo", //-- Type of cargo to use for the transport (e.g. "LargeCargo", "SmallCargo")
+    "RandomOrder": true, 
+    "SkipIfIncomingTransport": true, //-- True - skip the collection if another transport is already on its way, false - collect regardless.
+    "Exclude": [ //-- List of planets/moons to exclude from repatriation.
+        {
+            "Galaxy": 3,
+            "System": 333, 
+            "Position": 15, 
+            "Type": "Planet" //-- Set if you are excluding the planet or moon at this position 
+        }
+    ],
+    "CheckIntervalMin": 30, //-- Minimum time in minutes to wait before checking again for repatriation.
+    "CheckIntervalMax": 60 //-- Maximum time in minutes to wait before checking again for repatriation
+}
+```
 ### BuyOfferOfTheDay
 
 ## Expeditions
