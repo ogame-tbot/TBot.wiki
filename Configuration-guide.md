@@ -361,6 +361,8 @@ For example :
 ## AutoFarm
 Don't distinguish between the Spy Probe sent for the Auto Farm and the Spy Fleet for Fleet Save. 
 
+`` MaxWaitTime ``parameter in Auto Farm determines the maximum number of seconds the script will wait for a fleet slot to become available. If no slot opens up within this timeframe, the script will stop waiting and set a new timer to attempt farming again later.
+
 ## AutoHarvest
 ## AutoColonize
 ```
